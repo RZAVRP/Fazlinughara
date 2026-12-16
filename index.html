@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Website | Fazli Nugraha</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: #111827;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #38bdf8;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        .about p {
+            color: #cbd5e1;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 12px;
+            width: 200px;
+            border: 1px solid #334155;
+        }
+
+        .skill h3 {
+            color: #38bdf8;
+        }
+
+        .contact p {
+            margin: 12px;
+            color: #cbd5e1;
+        }
+
+        footer {
+            background: #111827;
+            text-align: center;
+            padding: 20px;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>FAZLI.</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">Tentang</a>
+            <a href="#skills">Keahlian</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <h1>Halo, Saya <span>Fazli Nugraha</span></h1>
+
+        <p>
+            Pelajar | Business Enthusiast | Technology & Creative Design
+        </p>
+
+        <a href="#about" class="btn">Kenali Saya</a>
+    </div>
+
+    <section class="about" id="about">
+        <h2>Tentang Saya</h2>
+
+        <p>
+            Perkenalkan, nama saya Fazli Nugraha.
+            Saya berusia 18 tahun dan merupakan siswa
+            SMK 3 Perguruan Cikini.
+
+            Saya memiliki ketertarikan dalam bidang bisnis,
+            teknologi, dan desain kreatif. Saya terus belajar,
+            mengembangkan kemampuan, serta membangun
+            pengalaman untuk meraih cita-cita saya.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Bidang yang Saya Minati</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">
+                <h3>Business</h3>
+                <p>Bisnis dan kewirausahaan</p>
+            </div>
+
+            <div class="skill">
+                <h3>Technology</h3>
+                <p>Teknologi dan komputer</p>
+            </div>
+
+            <div class="skill">
+                <h3>Creative Design</h3>
+                <p>Desain dan kreativitas digital</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Hubungi Saya</h2>
+
+        <p>Nama: Fazli Nugraha</p>
+        <p>Instagram: @username_kamu</p>
+        <p>Email: email_kamu@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Fazli Nugraha. All Rights Reserved.</p>
+    </footer>
